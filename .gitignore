@@ -1,0 +1,43 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Generated data (built by setup_all.py)
+data/raw/*.json
+data/evidence/*.jsonl
+data/evidence/*.json
+data/genome/*.json
+data/genome/*.pkl
+data/models/*.pkl
+data/models/*.xgb
+data/eval/*.json
+!data/eval/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
