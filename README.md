@@ -8,7 +8,7 @@ sdk_version: 5.0.0
 app_file: app_gradio.py
 pinned: false
 license: mit
-short_description: Cryptographically-attested SOX controls testing with dual-agent adjudication
+short_description:short_description: Adversarial AI for SOX controls with crypto attestation
 ---
 
 # Attestable
